@@ -1,0 +1,293 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #263238;
+  background: #fffaf4;
+}
+
+.header {
+  background: #173b35;
+  color: white;
+  padding: 20px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.header h2 span {
+  color: #f2b66d;
+}
+
+.header nav {
+  display: flex;
+  gap: 25px;
+}
+
+.header nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.header nav a:hover {
+  color: #f2b66d;
+}
+
+.home {
+  min-height: 70vh;
+}
+
+.home-content {
+  
+  padding: 85px 7%;
+  color: white;
+  background: linear-gradient(120deg, #173b35, #437d69);
+}
+
+.subtitle {
+  color: #d99a51;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+}
+
+.home-content h1,
+.page-content h1 {
+  font-size: clamp(30px, 5vw, 48px);
+  margin-bottom: 20px;
+}
+
+.home-content > p:not(.subtitle) {
+  max-width: 550px;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+.btn {
+  display: inline-block;
+  background: #f2b66d;
+  color: #173b35;
+  padding: 13px 22px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.destinations {
+  padding: 55px 7%;
+}
+
+.destinations h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px #00000012;
+  padding-bottom: 20px;
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card h3,
+.card p {
+  margin: 15px 18px 0;
+}
+
+.card p {
+  line-height: 1.6;
+  color: #66716d;
+}
+
+.page-content {
+  max-width: 850px;
+  min-height: 70vh;
+  margin: auto;
+  padding: 70px 25px;
+}
+
+.page-content > p:not(.subtitle) {
+  line-height: 1.9;
+  margin-bottom: 20px;
+}
+
+.page-content h2 {
+  margin: 30px 0 15px;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 30px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #d5ddd8;
+  border-radius: 6px;
+  font: inherit;
+}
+
+.contact-form button {
+  padding: 14px;
+  border: none;
+  border-radius: 6px;
+  background: #173b35;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.contact-form button:hover {
+  background: #28594d;
+}
+
+.footer {
+  background: #173b35;
+  color: white;
+  text-align: center;
+  padding: 30px 15px;
+  line-height: 2;
+}
+
+.footer p {
+  color: #d5e0dc;
+  font-size: 14px;
+}
+
+@media (max-width: 700px) {
+  .header {
+    justify-content: center;
+  }
+
+  .header nav {
+    gap: 15px;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .home-content {
+    padding: 60px 7%;
+  }
+}
+
+.blog-page {
+    padding: 60px 7%;
+    text-align: center;
+}
+
+.blog-page h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.blog-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.blog-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+.blog-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.blog-info {
+    padding: 20px;
+}
+
+.blog-info h3 {
+    text-transform: capitalize;
+}
+
+.blog-info p {
+    color: #666;
+    line-height: 1.6;
+}
+
+.read-more, .back-button {
+    display: inline-block;
+    background: #d97706;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+.single-blog {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+.single-blog img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.single-blog h1 {
+    margin: 25px 0;
+    text-transform: capitalize;
+}
+
+.single-blog p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #555;
+}
+
+@media (max-width: 768px) {
+    .blog-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .blog-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .single-blog img {
+        height: 250px;
+    }
+}
+
+
